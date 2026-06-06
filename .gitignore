@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+
+# Swift / SPM build outputs (multi-GB, regenerated)
+app/.build/
+.build/
+
+# Python venv (1+ GB, regenerated)
+venv/
+.venv/
+
+# Downloaded build assets (ffmpeg binary, python tarball — re-downloaded by build scripts)
+app/build_assets/
+build_assets/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Playwright MCP cache
+.playwright-mcp/
+
+# Build/run logs
+*.log
+app/build_app.log
+
+# Personal voice data (each user populates from their own past content)
+voice/examples_master.jsonl
+
+# Personal drafts, links, captions
+drafted_caption_*.txt
+friction_log.md
+links_to_embed.md
+
+# Local screenshots / debugging artifacts
+debug.png
+ready-state.png
+successful_mvp.png
+debug_state.py
+
+# Generated test video fixtures (anyone can regenerate via ffmpeg)
+x-test.mp4
+x-test-audio.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keys / secrets (none used, but defensive)
+.env
+.env.local
+*.pem
